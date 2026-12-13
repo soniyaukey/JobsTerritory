@@ -35,3 +35,6 @@ Then open [http://localhost:8000](http://localhost:8000). Choose **Explore the d
 ## Demo and deployment
 
 This repository contains a runnable local demo, not a hosted public deployment. To publish it, deploy these static files to a static hosting provider. For production use, replace browser-only storage and authentication with a secured backend, database, and appropriate privacy controls.
+
+## LIVE DEMO LINK
+https://8000-idb6qd9e2wytyqmg5qwpn-9f9819bbb44e5505.preview.raccoonai.tech/
